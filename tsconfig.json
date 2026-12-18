@@ -5,5 +5,7 @@
     "strict": true,
     "types": ["bun", "$app/types"]
   },
-  "include": ["src", "vite.config.ts"]
+  // .svelte を TS に変換して tsc 7 に検査させる (scripts/typecheck.ts)
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
+  "include": ["src", "scripts", "vite.config.ts"]
 }
