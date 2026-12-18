@@ -28,7 +28,7 @@ bun run dev
 | `bun run start`  | ビルド済みサーバー起動 (port 3000)      |
 | `bun run lint`   | oxlint と書式の確認 (`bun fmt --check`) |
 | `bun run format` | oxlint の自動修正と整形 (`bun fmt`)     |
-| `bun run check`  | svelte-check                            |
+| `bun run check`  | 型の検査 (tsc 7)                        |
 
 ## API
 
