@@ -12,7 +12,7 @@ concurrency:
 permissions:
   contents: read
 
-# 型の検査 (scripts/typecheck.ts) は tsc を node で動かす。ubuntu-latest の node を使う
+# 型の検査 (bun check) は .svelte の変換 (@sveltejs/ts-content-mapper) を node で動かす。ubuntu-latest の node を使う
 jobs:
   check:
     runs-on: ubuntu-latest
