@@ -11,6 +11,7 @@ Yahoo Japan主催のHack Day 2019内ハッカソンにて作成。
 - SQLite ([bun:sqlite](https://bun.sh/docs/api/sqlite)) — 駅名サジェスト + 経路検索キャッシュ
 - [Blades](https://github.com/open-sveti/blades) の Pico (素の CSS) + 自前スタイル (`src/app.css`) — UI
 - `bun lint` (Bun の既定の規則) + `bun fmt` — lint / format
+- Docker イメージ — `bun build --compile --trim` の実行ファイル 1 つ (画面のファイルも中) と glibc だけの distroless
 
 ## 開発
 
@@ -25,7 +26,7 @@ bun run dev
 | ---------------- | ----------------------------------------- |
 | `bun run dev`    | 開発サーバー起動                          |
 | `bun run build`  | プロダクションビルド                      |
-| `bun ./build`    | ビルド済みサーバー起動 (port 3000)        |
+| `./build/server` | ビルド済みサーバー起動 (port 3000)        |
 | `bun run lint`   | bun lint と書式の確認 (`bun fmt --check`) |
 | `bun run format` | bun lint の自動修正と整形 (`bun fmt`)     |
 | `bun run check`  | 型の検査 (bun check)                      |
