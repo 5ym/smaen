@@ -10,7 +10,7 @@ Yahoo Japan主催のHack Day 2019内ハッカソンにて作成。
 - [Bun](https://bun.sh) 1.5.0+ — ランタイム / パッケージマネージャ / lint (`bun lint`) / 型の検査 (`bun check`)
 - SQLite ([bun:sqlite](https://bun.sh/docs/api/sqlite)) — 駅名サジェスト + 経路検索キャッシュ
 - [Blades](https://github.com/open-sveti/blades) の Pico (素の CSS) + 自前スタイル (`src/app.css`) — UI
-- `bun lint` (`.oxlintrc.json` を読む) + `bun fmt` — lint / format
+- `bun lint` (Bun の既定の規則) + `bun fmt` — lint / format
 
 ## 開発
 
@@ -25,7 +25,7 @@ bun run dev
 | ---------------- | ----------------------------------------- |
 | `bun run dev`    | 開発サーバー起動                          |
 | `bun run build`  | プロダクションビルド                      |
-| `bun run start`  | ビルド済みサーバー起動 (port 3000)        |
+| `bun ./build`    | ビルド済みサーバー起動 (port 3000)        |
 | `bun run lint`   | bun lint と書式の確認 (`bun fmt --check`) |
 | `bun run format` | bun lint の自動修正と整形 (`bun fmt`)     |
 | `bun run check`  | 型の検査 (bun check)                      |

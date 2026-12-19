@@ -2,13 +2,10 @@
   "name": "smaen",
   "description": "スマートエンカウント — ふたりの中間の駅で待ち合わせ",
   "private": true,
-  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "dev": "bunx --bun vite dev",
     "build": "bunx --bun vite build",
-    "preview": "bunx --bun vite preview",
-    "start": "bun ./build",
     "check": "svelte-kit sync && bun check --runExternalCode",
     "lint": "bun lint && bun fmt --check",
     "format": "bun lint --fix && bun fmt"
